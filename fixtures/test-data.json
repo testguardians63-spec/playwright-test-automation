@@ -1,0 +1,1016 @@
+{
+  "US-001-TC-01": {
+    "tcId": "US-001-TC-01",
+    "module": "Login Page",
+    "testCategory": "Positive",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Deterministic fast-path: SRS credentials applied to happy-path test"
+  },
+  "US-001-TC-02": {
+    "tcId": "US-001-TC-02",
+    "module": "Login Page",
+    "testCategory": "Positive",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Deterministic fast-path: SRS credentials applied to happy-path test"
+  },
+  "US-001-TC-03": {
+    "tcId": "US-001-TC-03",
+    "module": "Success Page",
+    "testCategory": "Positive",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Deterministic fast-path: SRS credentials applied to happy-path test"
+  },
+  "US-001-TC-04": {
+    "tcId": "US-001-TC-04",
+    "module": "Login Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified by the SRS."
+      },
+      {
+        "inputField": "password",
+        "testValue": "wrongpassword",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Deliberately deviating from the effective credentials to test negative scenario."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set for negative login scenario using valid username and invalid password."
+  },
+  "US-001-TC-05": {
+    "tcId": "US-001-TC-05",
+    "module": "Login Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Leave the username field empty as per the test steps."
+      },
+      {
+        "inputField": "password",
+        "testValue": "",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Leave the password field empty as per the test steps."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set for leaving both username and password fields empty."
+  },
+  "US-001-TC-06": {
+    "tcId": "US-001-TC-06",
+    "module": "Login Page",
+    "testCategory": "Boundary",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified by the SRS."
+      },
+      {
+        "inputField": "password",
+        "testValue": "P@ssw0rd",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified by the SRS."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set for boundary conditions using valid credentials."
+  },
+  "US-001-TC-07": {
+    "tcId": "US-001-TC-07",
+    "module": "Login Page",
+    "testCategory": "Boundary",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified."
+      },
+      {
+        "inputField": "password",
+        "testValue": "P@ssw0rdP@ssw0rdP@ssw0rdP@ssw0rd",
+        "dataCategory": "boundary",
+        "isEdgeCase": true,
+        "notes": "Using a password that exceeds the typical length limit to test boundary conditions."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set includes a valid username and a password that exceeds the typical length limit."
+  },
+  "US-002-TC-01": {
+    "tcId": "US-002-TC-01",
+    "module": "Login Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "incorrectUser",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "This value deviates from the effective credentials to test negative login scenarios."
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "This value is taken from the effective credentials."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set for negative login scenario with an invalid username."
+  },
+  "US-003-TC-01": {
+    "tcId": "US-003-TC-01",
+    "module": "Login Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified by the SRS."
+      },
+      {
+        "inputField": "password",
+        "testValue": "incorrectPassword",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Deliberately deviating from the effective credentials to test negative scenario."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set for negative login scenario using incorrect password."
+  },
+  "US-004-TC-01": {
+    "tcId": "US-004-TC-01",
+    "module": "Login Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Empty field as per the negative test case requirements."
+      },
+      {
+        "inputField": "password",
+        "testValue": "",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Empty field as per the negative test case requirements."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set for submitting empty fields in the login form."
+  },
+  "US-004-TC-02": {
+    "tcId": "US-004-TC-02",
+    "module": "Login Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified."
+      },
+      {
+        "inputField": "password",
+        "testValue": "",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Leaving the password field empty to test negative scenario."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set for negative login scenario with valid username and empty password."
+  },
+  "US-004-TC-03": {
+    "tcId": "US-004-TC-03",
+    "module": "Login Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Leaving the username field empty as per the test case steps."
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective password as per the test case steps."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set for leaving the username field empty and using the effective password."
+  },
+  "US-005-TC-01": {
+    "tcId": "US-005-TC-01",
+    "module": "Success Page",
+    "testCategory": "Positive",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Deterministic fast-path: SRS credentials applied to happy-path test"
+  },
+  "US-005-TC-02": {
+    "tcId": "US-005-TC-02",
+    "module": "Success Page",
+    "testCategory": "Positive",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Deterministic fast-path: SRS credentials applied to happy-path test"
+  },
+  "US-005-TC-03": {
+    "tcId": "US-005-TC-03",
+    "module": "Success Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified by the pipeline."
+      },
+      {
+        "inputField": "password",
+        "testValue": "WrongPassword123",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Deliberately deviating from the effective credentials to test negative login."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set includes valid username and invalid password to verify 'Log out' element is not present."
+  },
+  "US-005-TC-04": {
+    "tcId": "US-005-TC-04",
+    "module": "Success Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student123",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "This value is different from the effective credentials to test negative login."
+      },
+      {
+        "inputField": "password",
+        "testValue": "WrongPassword123",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "This value is different from the effective credentials to test negative login."
+      },
+      {
+        "inputField": "username",
+        "testValue": "",
+        "dataCategory": "invalid",
+        "isEdgeCase": true,
+        "notes": "Empty field to test negative login."
+      },
+      {
+        "inputField": "password",
+        "testValue": "",
+        "dataCategory": "invalid",
+        "isEdgeCase": true,
+        "notes": "Empty field to test negative login."
+      },
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "This value is the same as the effective credentials, but used to ensure the logout functionality works as expected."
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "This value is the same as the effective credentials, but used to ensure the logout functionality works as expected."
+      },
+      {
+        "inputField": "email",
+        "testValue": "student@practicetestautomation.com",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "This value is valid but not used in the login process to test negative login."
+      },
+      {
+        "inputField": "firstName",
+        "testValue": "Test",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "This value is valid but not used in the login process to test negative login."
+      },
+      {
+        "inputField": "lastName",
+        "testValue": "Guardian",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "This value is valid but not used in the login process to test negative login."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set includes invalid credentials, empty fields, and valid credentials to test negative login and logout functionality."
+  },
+  "US-005-TC-05": {
+    "tcId": "US-005-TC-05",
+    "module": "Success Page",
+    "testCategory": "Boundary",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "st",
+        "dataCategory": "boundary",
+        "isEdgeCase": true,
+        "notes": "Minimum username length boundary test, as per the SRS."
+      },
+      {
+        "inputField": "password",
+        "testValue": "Pass",
+        "dataCategory": "boundary",
+        "isEdgeCase": true,
+        "notes": "Minimum password length boundary test, as per the SRS."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set for boundary conditions on username and password fields."
+  },
+  "US-005-TC-06": {
+    "tcId": "US-005-TC-06",
+    "module": "Success Page",
+    "testCategory": "Boundary",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "Fallback — LLM output unparseable; using srs credentials"
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "Fallback — using srs credentials"
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Fallback test data (LLM parse failed) using srs credentials"
+  },
+  "US-006-TC-01": {
+    "tcId": "US-006-TC-01",
+    "module": "Login Page",
+    "testCategory": "Positive",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Deterministic fast-path: SRS credentials applied to happy-path test"
+  },
+  "US-006-TC-02": {
+    "tcId": "US-006-TC-02",
+    "module": "Login Page",
+    "testCategory": "Positive",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Deterministic fast-path: SRS credentials applied to happy-path test"
+  },
+  "US-006-TC-03": {
+    "tcId": "US-006-TC-03",
+    "module": "Login Page",
+    "testCategory": "Positive",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Deterministic fast-path: SRS credentials applied to happy-path test"
+  },
+  "US-006-TC-04": {
+    "tcId": "US-006-TC-04",
+    "module": "Login Page",
+    "testCategory": "Positive",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "SRS-provided credential, used verbatim for happy-path scenario"
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Deterministic fast-path: SRS credentials applied to happy-path test"
+  },
+  "US-006-TC-05": {
+    "tcId": "US-006-TC-05",
+    "module": "Login Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "invalid_username",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "To test the negative scenario where an invalid username is entered."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data for verifying the non-visibility and non-enablement of the username input field with an invalid username."
+  },
+  "US-006-TC-06": {
+    "tcId": "US-006-TC-06",
+    "module": "Login Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials provided by the pipeline."
+      },
+      {
+        "inputField": "password",
+        "testValue": "",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Verifying the behavior when the password field is empty."
+      },
+      {
+        "inputField": "password",
+        "testValue": "WrongPassword123",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Verifying the behavior with a wrong password."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set for verifying the visibility and enabled state of the password input field."
+  },
+  "US-006-TC-07": {
+    "tcId": "US-006-TC-07",
+    "module": "Login Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "invalid_user",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "To test the negative scenario where an invalid username is entered."
+      },
+      {
+        "inputField": "password",
+        "testValue": "wrongpassword",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "To test the negative scenario where an incorrect password is entered."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set includes invalid username and password to verify the submit button is not visible and not enabled."
+  },
+  "US-006-TC-08": {
+    "tcId": "US-006-TC-08",
+    "module": "Login Page",
+    "testCategory": "Negative",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student@invalid.com",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Using an invalid email format to test negative login scenario."
+      },
+      {
+        "inputField": "password",
+        "testValue": "InvalidPassword123",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Using a wrong password to test negative login scenario."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set includes invalid email and password to verify negative login scenario."
+  },
+  "US-006-TC-09": {
+    "tcId": "US-006-TC-09",
+    "module": "Login Page",
+    "testCategory": "Boundary",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified by the SRS."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set for verifying the visibility and enabling of the username input field using valid credentials."
+  },
+  "US-006-TC-10": {
+    "tcId": "US-006-TC-10",
+    "module": "Login Page",
+    "testCategory": "Boundary",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "Fallback — LLM output unparseable; using srs credentials"
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "credential",
+        "isEdgeCase": false,
+        "notes": "Fallback — using srs credentials"
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Fallback test data (LLM parse failed) using srs credentials"
+  },
+  "US-006-TC-11": {
+    "tcId": "US-006-TC-11",
+    "module": "Login Page",
+    "testCategory": "Boundary",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified by the SRS."
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified by the SRS."
+      },
+      {
+        "inputField": "email",
+        "testValue": "student",
+        "dataCategory": "invalid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials' email field value as an invalid input."
+      },
+      {
+        "inputField": "firstName",
+        "testValue": "Test",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials' first name field value."
+      },
+      {
+        "inputField": "lastName",
+        "testValue": "Guardian",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials' last name field value."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set includes valid and invalid inputs for various fields to ensure the submit button is visible and enabled."
+  },
+  "US-006-TC-12": {
+    "tcId": "US-006-TC-12",
+    "module": "Login Page",
+    "testCategory": "Boundary",
+    "testDataRows": [
+      {
+        "inputField": "username",
+        "testValue": "student",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified by the SRS."
+      },
+      {
+        "inputField": "password",
+        "testValue": "Password123",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified by the SRS."
+      },
+      {
+        "inputField": "email",
+        "testValue": "student",
+        "dataCategory": "invalid",
+        "isEdgeCase": true,
+        "notes": "Using the username instead of a proper email format to test boundary conditions."
+      },
+      {
+        "inputField": "firstName",
+        "testValue": "Test",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified by the SRS."
+      },
+      {
+        "inputField": "lastName",
+        "testValue": "Guardian",
+        "dataCategory": "valid",
+        "isEdgeCase": false,
+        "notes": "Using the effective credentials as specified by the SRS."
+      }
+    ],
+    "credentialsUsed": {
+      "username": "student",
+      "password": "Password123",
+      "email": "student",
+      "firstName": "Test",
+      "lastName": "Guardian"
+    },
+    "credentialSource": "srs",
+    "navigationUrl": "https://practicetestautomation.com/practice-test-login/",
+    "summary": "Test data set includes valid and invalid boundary conditions for username, password, email, and personal information fields."
+  }
+}
