@@ -15,14 +15,20 @@ test.describe('Login Page', () => {
   test('US-001-TC-01 - User can log in with valid credentials', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
-    // Preconditions: User is on the Login Page
+    // Step 1: Navigate to /practice-test-login/
     await loginPage.goto(testData.navigationUrl);
-    await expect(loginPage.isLoaded()).toBe(true);
 
-    // Steps
+    // Step 2: Type 'student' into the Username field
     await loginPage.login(testData.credentialsUsed.username, testData.credentialsUsed.password);
 
-    // Expected: System navigates away from the login page
-    await expect(page.url()).not.toContain('/practice-test-login/');
+    // Expected: User is redirected to the Success Page
+    await expect(page).toHaveURL(/practicetestautomation.com/logged-in-successfully\//);
+
+    // Expected: The page body contains the word 'Congratulations' and the phrase 'successfully logged in'
+    await expect(page).toContainText('Congratulations');
+    await expect(page).toContainText('successfully logged in');
+
+    // Expected: A Log out button is visible
+    await expect(page.locator('button:has-text("Log out")')).toBeVisible();
   });
 });

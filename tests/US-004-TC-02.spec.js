@@ -16,11 +16,11 @@ test.describe('Login Page', () => {
     const loginPage = new LoginPage(page);
 
     // Preconditions: User is on the Login Page
-    await loginPage.goto();
+    await loginPage.goto(testData.navigationUrl);
     await expect(loginPage.isLoaded()).toBe(true);
 
     // Steps
-    await loginPage.login(testData['US-004-TC-02'].testDataRows[0].testValue, testData['US-004-TC-02'].testDataRows[1].testValue);
+    await loginPage.login(testData.testDataRows[0].testValue, testData.testDataRows[1].testValue);
 
     // Expected: The error element becomes visible with text 'Your password is invalid!'
     await expect(loginPage.getErrorElement()).toBeVisible();

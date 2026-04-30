@@ -12,18 +12,18 @@ const testData = JSON.parse(readFileSync(join(__dirname, '../fixtures/test-data.
  * @priority Medium
  */
 test.describe('Login Page', () => {
-  test('US-006-TC-06 - Verify Password input is present and enabled (Negative)', async ({ page }) => {
+  test('US-006-TC-06 - Verify Password input is present and enabled', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
     // Preconditions: User is on the Login Page
     await loginPage.goto(testData.navigationUrl);
     await expect(loginPage.isLoaded()).toBe(true);
 
-    // Steps: Navigate to the Login Page | Verify Password input (#password) is not present | Verify Password input (#password) is not enabled
+    // Steps: Verify Password input (#password) is present
     const passwordInput = loginPage.getPasswordInput();
+    await expect(passwordInput).toBeVisible();
 
-    // Expected: Password input (#password) is not visible and not enabled
-    await expect(passwordInput).not.toBeVisible();
-    await expect(passwordInput).toBeDisabled();
+    // Verify Password input (#password) is enabled
+    await expect(passwordInput).toBeEnabled();
   });
 });

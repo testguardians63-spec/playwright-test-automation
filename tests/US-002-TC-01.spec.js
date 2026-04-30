@@ -16,14 +16,14 @@ test.describe('Login Page', () => {
     const loginPage = new LoginPage(page);
 
     // Preconditions: User is on the Login Page
-    await loginPage.goto();
+    await loginPage.goto(testData['US-002-TC-01'].navigationUrl);
     await expect(loginPage.isLoaded()).toBe(true);
 
-    // Steps
+    // Steps: 1. Enter username incorrectUser | 2. Enter password Password123 | 3. Click Submit
     await loginPage.login(testData['US-002-TC-01'].testDataRows[0].testValue, testData['US-002-TC-01'].testDataRows[1].testValue);
 
-    // Expected
-    await expect(page.url()).not.toChange();
-    await expect(page.locator('text=Your username is invalid!')).toBeVisible();
+    // Expected: An error message becomes visible and the page URL does not change
+    await expect(page.locator('text=Invalid username or password')).toBeVisible();
+    await expect(page.url()).toBe(testData['US-002-TC-01'].navigationUrl);
   });
 });

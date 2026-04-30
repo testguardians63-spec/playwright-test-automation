@@ -11,18 +11,18 @@ const testData = JSON.parse(readFileSync(join(__dirname, '../fixtures/test-data.
  * @requirement US-001
  * @priority High
  */
-test.describe('Login Page', () => {
-  test('US-001-TC-04 - User cannot log in with invalid credentials', async ({ page }) => {
+test.describe('Success Page', () => {
+  test('US-001-TC-04 - Success page URL is correct', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
-    // Preconditions: User is on the Login Page
+    // Preconditions: User is on the Success Page
     await loginPage.goto(testData.navigationUrl);
-    await expect(loginPage.isLoaded()).toBe(true);
+    await loginPage.login(testData.credentialsUsed.username, testData.credentialsUsed.password);
 
-    // Steps: Navigate to /practice-test-login/ | Type 'student' into the Username field | Type 'wrongpassword' into the Password field | Click Submit
-    await loginPage.login(testData.testDataRows[0].testValue, testData.testDataRows[1].testValue);
+    // Steps: 1. Navigate to /logged-in-successfully/
+    await loginPage.goto('/logged-in-successfully/');
 
-    // Expected: System displays an error message indicating invalid credentials
-    await expect(page.locator('//div[contains(text(), "Invalid credentials")]')).toBeVisible();
+    // Expected: The current URL contains 'practicetestautomation.com/logged-in-successfully/'
+    expect(page.url()).toContain('practicetestautomation.com/logged-in-successfully/');
   });
 });

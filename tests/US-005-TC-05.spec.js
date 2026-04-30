@@ -12,22 +12,17 @@ const testData = JSON.parse(readFileSync(join(__dirname, '../fixtures/test-data.
  * @priority Medium
  */
 test.describe('Success Page', () => {
-  test('US-005-TC-05 - Log out control is visible on the success page with minimum username length', async ({ page }) => {
+  test('US-005-TC-05 - Log out control is visible with minimum length username and password', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
-    // Step 1: Navigate to the login page
-    await loginPage.goto();
+    // Preconditions: User is logged in and on the success page
+    await loginPage.goto(testData.navigationUrl);
+    await loginPage.login(testData.credentialsUsed.username, testData.credentialsUsed.password);
 
-    // Step 2: Enter minimum username length and valid password
-    await loginPage.login(testData['US-005-TC-05'].testDataRows[0].testValue, testData['US-005-TC-05'].credentialsUsed.password);
+    // Steps: Navigate to the success page | Enter minimum length username and password | Click the Log in button | Navigate to the success page | Verify that the 'Log out' button is visible
+    await loginPage.login(testData.testDataRows[0].testValue, testData.testDataRows[1].testValue);
 
-    // Step 3: Navigate to the success page
-    // Assuming there is a method to navigate to the success page after login
-    await page.goto('https://practicetestautomation.com/practice-test-success/');
-
-    // Step 4: Verify that a clickable element with visible text 'Log out' is present
-    const logoutButton = page.locator('text=Log out');
-    await expect(logoutButton).toBeVisible();
-    await expect(logoutButton).toBeEnabled();
+    // Expected: The 'Log out' button is visible on the success page
+    await expect(loginPage.logoutButton).toBeVisible();
   });
 });

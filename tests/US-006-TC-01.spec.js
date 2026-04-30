@@ -15,9 +15,13 @@ test.describe('Login Page', () => {
   test('US-006-TC-01 - Verify Username input is present and enabled', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
-    // Steps
-    await loginPage.goto();
+    // Step: Navigate to the Login Page
+    await loginPage.goto(testData.navigationUrl);
+
+    // Step: Verify Username input (#username) is present
     await expect(loginPage.getUsernameInput()).toBeVisible();
+
+    // Step: Verify Username input (#username) is enabled
     await expect(loginPage.getUsernameInput()).toBeEnabled();
   });
 });

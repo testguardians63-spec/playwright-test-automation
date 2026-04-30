@@ -12,7 +12,7 @@ const testData = JSON.parse(readFileSync(join(__dirname, '../fixtures/test-data.
  * @priority Medium
  */
 test.describe('Login Page', () => {
-  test('US-006-TC-09 - Verify Username input is present and enabled (Boundary)', async ({ page }) => {
+  test('US-006-TC-09 - Verify Username input is present and enabled', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
     // Preconditions: User is on the Login Page
@@ -20,9 +20,10 @@ test.describe('Login Page', () => {
     await expect(loginPage.isLoaded()).toBe(true);
 
     // Steps: Verify Username input (#username) is present
-    await expect(loginPage.usernameInput()).toBeVisible();
+    const usernameInput = loginPage.getUsernameInput();
+    await expect(usernameInput).toBeVisible();
 
-    // Steps: Verify Username input (#username) is enabled
-    await expect(loginPage.usernameInput()).toBeEnabled();
+    // Verify Username input (#username) is enabled
+    await expect(usernameInput).toBeEnabled();
   });
 });

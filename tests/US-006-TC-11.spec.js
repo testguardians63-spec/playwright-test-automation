@@ -12,17 +12,18 @@ const testData = JSON.parse(readFileSync(join(__dirname, '../fixtures/test-data.
  * @priority Medium
  */
 test.describe('Login Page', () => {
-  test('US-006-TC-11 - Verify Submit button is present and enabled (Boundary)', async ({ page }) => {
+  test('US-006-TC-11 - Verify Submit button is present and enabled', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
     // Preconditions: User is on the Login Page
-    await loginPage.goto(testData['US-006-TC-11'].navigationUrl);
+    await loginPage.goto(testData.navigationUrl);
     await expect(loginPage.isLoaded()).toBe(true);
 
     // Steps: Verify Submit button (#submit) is present
-    await expect(loginPage.submitButton()).toBeVisible();
+    const submitButton = loginPage.getSubmitButton();
+    await expect(submitButton).toBeVisible();
 
     // Verify Submit button (#submit) is enabled
-    await expect(loginPage.submitButton()).toBeEnabled();
+    await expect(submitButton).toBeEnabled();
   });
 });

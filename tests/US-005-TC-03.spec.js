@@ -19,10 +19,10 @@ test.describe('Success Page', () => {
     await loginPage.goto(testData.navigationUrl);
     await expect(loginPage.isLoaded()).toBe(true);
 
-    // Steps: Navigate to the login page | Verify that a clickable element with visible text 'Log out' is not present
+    // Steps: Navigate to the login page | Verify that the 'Log out' button is not visible
     await loginPage.login(testData.credentialsUsed.username, testData.credentialsUsed.password);
 
-    // Expected: A clickable element with visible text 'Log out' is not present on the login page
+    // Expected: The 'Log out' button is not visible on the login page
     await expect(loginPage.isLogoutButtonVisible()).toBe(false);
   });
 });

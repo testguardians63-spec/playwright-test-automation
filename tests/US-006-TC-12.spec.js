@@ -12,13 +12,13 @@ const testData = JSON.parse(readFileSync(join(__dirname, '../fixtures/test-data.
  * @priority Low
  */
 test.describe('Login Page', () => {
-  test('US-006-TC-12 - Verify Page title is correct (Boundary)', async ({ page }) => {
+  test('US-006-TC-12 - Verify Page title is correct', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
-    // Preconditions: User is on the Login Page
-    await loginPage.goto(testData['US-006-TC-12'].navigationUrl);
+    // Steps
+    await loginPage.goto();
 
-    // Steps: Navigate to the Login Page | Verify browser document.title contains 'Test Login'
-    await expect(page).toHaveTitle(/Test Login/);
+    // Expected
+    expect(await page.title()).toContain('Test Login');
   });
 });
