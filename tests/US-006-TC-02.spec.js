@@ -15,13 +15,9 @@ test.describe('Login Page', () => {
   test('US-006-TC-02 - Verify Password input is present and enabled', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
-    // Step 1: Navigate to the Login Page
-    await loginPage.goto(testData.navigationUrl);
-
-    // Step 2: Verify Password input (#password) is present
+    // Steps
+    await loginPage.goto();
     await expect(loginPage.passwordInput).toBeVisible();
-
-    // Step 3: Verify Password input (#password) is enabled
     await expect(loginPage.passwordInput).toBeEnabled();
   });
 });

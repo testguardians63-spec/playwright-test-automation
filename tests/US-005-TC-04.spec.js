@@ -21,6 +21,13 @@ test.describe('Success Page', () => {
 
     // Steps: Navigate to the login page | Click the 'Log out' button
     await loginPage.login(testData.credentialsUsed.username, testData.credentialsUsed.password);
-    await expect(page.url()).not.toContain('/success-page');
+    await loginPage.logout();
+
+    // Expected: The user remains on the login page with username and password fields visible and empty
+    await expect(loginPage.isLoaded()).toBe(true);
+    await expect(loginPage.getUsernameField()).toBeVisible();
+    await expect(loginPage.getPasswordField()).toBeVisible();
+    await expect(loginPage.getUsernameField()).toBeEmpty();
+    await expect(loginPage.getPasswordField()).toBeEmpty();
   });
 });

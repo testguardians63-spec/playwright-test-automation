@@ -12,7 +12,7 @@ const testData = JSON.parse(readFileSync(join(__dirname, '../fixtures/test-data.
  * @priority Medium
  */
 test.describe('Login Page', () => {
-  test('US-006-TC-10 - Verify Password input is present and enabled (Boundary)', async ({ page }) => {
+  test('US-006-TC-10 - Verify Password input is present and enabled', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
     // Preconditions: User is on the Login Page

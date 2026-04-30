@@ -54,7 +54,7 @@ export default class LoginPage {
   }
 
   async isLoaded() {
-    await expect(this.skipToContentLink).toBeVisible();
+    return await this.page.isVisible('#username');
   }
 
   async login(username, password) {

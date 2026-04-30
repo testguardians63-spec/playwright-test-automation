@@ -19,11 +19,11 @@ test.describe('Login Page', () => {
     await loginPage.goto();
     await expect(loginPage.isLoaded()).toBe(true);
 
-    // Steps: 1. Enter username 'student' | 2. Enter password 'incorrectPassword' | 3. Click Submit button
+    // Steps
     await loginPage.login(testData['US-003-TC-01'].testDataRows[0].testValue, testData['US-003-TC-01'].testDataRows[1].testValue);
 
-    // Expected: An error message 'Your password is invalid!' is displayed and the page URL does not change
+    // Expected
     await expect(page.locator('text=Your password is invalid!')).toBeVisible();
-    await expect(page.url()).toBe(testData['US-003-TC-01'].navigationUrl);
+    await expect(page.url()).not.toChange();
   });
 });

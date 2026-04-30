@@ -15,14 +15,15 @@ test.describe('Login Page', () => {
   test('US-004-TC-01 - User submits login form with both fields empty', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
-    // Step 1: Click Submit without typing into either field
-    await loginPage.goto();
+    // Preconditions: User is on the Login Page
+    await loginPage.goto(testData.navigationUrl);
+    await expect(loginPage.isLoaded()).toBe(true);
+
+    // Steps
     await loginPage.login('', '');
 
-    // Step 2: Observe the URL remains on /practice-test-login/
-    expect(page.url()).toBe('https://practicetestautomation.com/practice-test-login/');
-
-    // Step 3: Observe the login page is still rendered
-    expect(await loginPage.isLoaded()).toBe(true);
+    // Expected
+    await expect(page.url()).toBe(testData.navigationUrl);
+    await expect(loginPage.isLoaded()).toBe(true);
   });
 });

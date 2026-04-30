@@ -23,10 +23,10 @@ test.describe('Success Page', () => {
 
     // Step 3: Navigate to the success page
     // Assuming there is a method to navigate to the success page
-    // await successPage.goto();
+    await page.goto('https://practicetestautomation.com/practice-test-success/');
 
-    // Step 4: Verify that a clickable element with visible text 'Log out' is present
-    const logoutButton = page.locator('text=Log out');
+    // Step 4: Verify that the 'Log out' button is visible
+    const logoutButton = page.locator('button:has-text("Log out")');
     await expect(logoutButton).toBeVisible();
   });
 });

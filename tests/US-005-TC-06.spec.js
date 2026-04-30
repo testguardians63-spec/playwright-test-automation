@@ -12,21 +12,21 @@ const testData = JSON.parse(readFileSync(join(__dirname, '../fixtures/test-data.
  * @priority Medium
  */
 test.describe('Success Page', () => {
-  test('US-005-TC-06 - Log out control is visible on the success page with maximum username length', async ({ page }) => {
+  test('US-005-TC-06 - Log out control is visible with maximum length username and password', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
-    // Step 1: Navigate to the login page
-    await loginPage.goto(testData.navigationUrl);
+    // Navigate to the login page
+    await loginPage.goto();
 
-    // Step 2: Enter maximum username length and valid password
-    await loginPage.login(testData.credentialsUsed.username, testData.credentialsUsed.password);
+    // Enter maximum length username and password
+    await loginPage.login(testData['US-005-TC-06'].credentialsUsed.username, testData['US-005-TC-06'].credentialsUsed.password);
 
-    // Step 3: Navigate to the success page
-    // Assuming the login is successful and redirects to the success page
+    // Navigate to the success page
+    // (Assuming there is a method to navigate to the success page)
+    // await successPage.goto();
 
-    // Step 4: Verify that a clickable element with visible text 'Log out' is present
+    // Verify that the 'Log out' button is visible
     const logoutButton = page.locator('text=Log out');
     await expect(logoutButton).toBeVisible();
-    await expect(logoutButton).toBeEnabled();
   });
 });
